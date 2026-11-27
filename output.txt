@@ -1,0 +1,3 @@
+Enter a log message:
+
+[31m Hope A will be your grade! 
